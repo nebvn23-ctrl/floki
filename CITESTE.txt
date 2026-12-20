@@ -1,0 +1,13 @@
+$FLOKI — Floki's Workshop
+
+FISIERE
+  index.html  - tot site-ul (modelul 3D, video-ul, pozele si codul sunt in interior)
+  config.js   - singurul fisier pe care il editezi (CA, link-uri, ticker)
+
+CUM IL PUI PE GITHUB PAGES / NETLIFY / VERCEL
+  1. Urca AMBELE fisiere (index.html + config.js) in radacina repo-ului.
+  2. GitHub: Settings > Pages > Deploy from branch > main / root.
+  3. Cand ai CA-ul: editezi doar config.js si dai commit.
+
+NU deschide index.html cu dublu-click din calculator: browserul blocheaza modelul 3D
+pe file://. Foloseste hostingul sau un server local (ex: python -m http.server).
