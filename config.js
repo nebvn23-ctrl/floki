@@ -2,7 +2,7 @@
 window.FLOKI_CONFIG = {
   TICKER: '$FLOKI',              // ticker shown everywhere (also on the 3D coins and the sky letters)
   NAME: 'Floki Santa',
-  CA: '2fxpnPVeXT1TAzQXSVZCTziXthsfR2XoKNgjGRV7pump',                        // contract address — empty = "CA COMING SOON"
+  CA: 'EkRZ73VYfJrNBF2kVCNii6Yp1JLSXUEKdTeFEUv5pump',                        // contract address — empty = "CA COMING SOON"
   X_URL: 'https://x.com/FlokiSantaPUMP',                     // your X / Twitter link
   TG_URL: '',                    // Telegram (empty = button hidden)
   IG_URL: '',                    // Instagram (empty = button hidden)
